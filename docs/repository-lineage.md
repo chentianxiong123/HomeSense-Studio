@@ -24,16 +24,17 @@
 - `created`：GitHub 仓库创建时间（UTC）
 - `last_commit`：默认分支 HEAD 的 commit author date（UTC）
 - `pushed`：GitHub `pushed_at`，即最后一次向仓库 push 的时间；可能因归档、分支/tag 操作而晚于 `last_commit`
+- `commits`：默认分支可达 commit 数（快照时间 2026-11-28）
 
-| 顺序 | 仓库 | created | last_commit | pushed | 状态 |
-|---|---|---|---|---|---|
-| 1 | HomeSense | 2026-04-07 06:31 | 2026-04-17 17:02 | 2026-04-17 17:02 | archived |
-| 2 | adb-cli | 2026-04-11 08:05 | 2026-04-11 09:16 | 2026-04-11 09:16 | archived |
-| 3 | hami-cli | 2026-04-11 08:07 | 2026-04-11 09:16 | 2026-04-11 09:16 | archived |
-| 4 | mi-cli | 2026-05-18 13:59 | 2026-05-18 14:07 | 2026-08-20 08:49 | archived |
-| 5 | HomeSense-Studio-old | 2026-05-19 10:21 | 2026-05-31 12:37 | 2026-08-20 04:34 | active |
-| 6 | HomeSense-Studio | 2026-06-07 02:23 | 2026-11-28 07:01 | 2026-11-28 07:04 | active（父集/总归档） |
-| 7 | HomeSense-Studio-v6 | 2026-09-04 02:42 | 2026-09-05 14:25 | 2026-09-14 13:37 | archived（2026-11-28 删除独立仓库，内容保留在本仓库 `source/HomeSense-Studio-v6`） |
+| 顺序 | 仓库 | created | last_commit | pushed | commits | 状态 |
+|---|---|---|---|---|---|---|
+| 1 | HomeSense | 2026-04-07 06:31 | 2026-04-17 17:02 | 2026-04-17 17:02 | 8 | archived |
+| 2 | adb-cli | 2026-04-11 08:05 | 2026-04-11 09:16 | 2026-04-11 09:16 | 2 | archived |
+| 3 | hami-cli | 2026-04-11 08:07 | 2026-04-11 09:16 | 2026-04-11 09:16 | 2 | archived |
+| 4 | mi-cli | 2026-05-18 13:59 | 2026-05-18 14:07 | 2026-08-20 08:49 | 1 | archived |
+| 5 | HomeSense-Studio-old | 2026-05-19 10:21 | 2026-05-31 12:37 | 2026-08-20 04:34 | 34 | active |
+| 6 | HomeSense-Studio | 2026-06-07 02:23 | 2026-11-28 07:01 | 2026-11-28 07:04 | 345 | active（父集/总归档） |
+| 7 | HomeSense-Studio-v6 | 2026-09-04 02:42 | 2026-09-05 14:25 | 2026-09-14 13:37 | 9 | archived（2026-11-28 删除独立仓库，内容保留在本仓库 `source/HomeSense-Studio-v6`） |
 
 说明：`mi-cli` 和 `HomeSense-Studio-old` 的 `pushed` 明显晚于 `last_commit`，对应归档/迁移操作，不代表代码继续维护。
 
